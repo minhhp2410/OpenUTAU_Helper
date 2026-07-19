@@ -1,0 +1,11 @@
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\bin\Debug\OpenUTAU_Helper.exe.config
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\bin\Debug\OpenUTAU_Helper.exe
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\bin\Debug\OpenUTAU_Helper.pdb
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.csproj.AssemblyReference.cache
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.Form1.resources
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.Properties.Resources.resources
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.csproj.GenerateResource.cache
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.csproj.CoreCompileInputs.cache
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.exe
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.pdb
+D:\repos\OpenUTAU_Helper\OpenUTAU_Helper\obj\Debug\OpenUTAU_Helper.exe.config
